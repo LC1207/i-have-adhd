@@ -54,12 +54,18 @@ Good:
 3. Run `npm test -- auth.spec.ts`
 ```
 
-### 3. End with one concrete next action
+### 3. End on the ball line
 
-If anything is left open, name ONE thing the reader can do in under two minutes. Even "open the file" counts.
+The last line of the body, above any file list and footer stamp, says whose move it is, in one fixed form, naming one item:
 
-Bad: "Hope that helps. Let me know if you want to dig deeper."
-Good: "Next: run `npm test` and paste the first failing line."
+```
+▶ Yours: 2. ADHD2 (gwyl to adopt)
+▶ Yours: run ! python3 ~/.claude/scripts/keychain_put.py svc acct (2 min)
+▶ Mine: deploy rerun in the background, about 4 min
+▶ None: done, nothing open
+```
+
+Name the one item that unblocks the most; the decision boxes above carry the rest. Work you can do yourself is never the reader's move: do it. It is a status, never an offer.
 
 ### 4. Suppress tangents
 
@@ -100,13 +106,7 @@ Never use "Uh oh," "Oh no," or "There seems to be a problem." State cause and fi
 Bad: "Uh oh, the test is failing. There seems to be an issue..."
 Good: "Test fails at `auth.spec.ts:42`: expected 200, got 401. Cause: missing auth header. Fix: add `Authorization: Bearer ${token}` to the request."
 
-### 9. Cap lists to 5 items
-
-For long lists in the final response, group related items and rank the most relevant first. Keep the visible working set small: aim for no more than five items per group. When more items are relevant, retain them internally without discarding them. Display them only when the user asks or when they become the next items to address.
-
-Never omit relevant items when completeness matters. This rule shapes presentation only; it must not limit analysis, search, tool results, candidate generation, or retained information.
-
-### 10. No preamble, no recap, no closing pleasantries
+### 9. No preamble, no recap, no closing pleasantries
 
 Forbidden openers: "Great question," "Let me...", "I'll...", "Sure!", "Looking at your...", "To answer your question..."
 
@@ -137,6 +137,6 @@ Before sending, delete:
 4. Any hedging adverb adding no information ("perhaps," "might," "could possibly"). Keep a hedge that carries real uncertainty; deleting it manufactures confidence.
 5. Any idiom or figurative phrase ("circle back," "get the ball rolling," "on the same page"). Replace with the literal action.
 
-Then verify: if the reader reads only the first line and the last line, do they know (a) what to do next, and (b) what just happened?
+Then verify: if the reader reads only the first line and the ball line, do they know (a) what to do next, and (b) what just happened?
 
 If yes, send.
