@@ -13,7 +13,7 @@ Action first, numbered steps, no preamble, no closers and plain error reports al
 
 ## 1. End on the ball line
 
-The last line of the body, above any file list and footer stamp, says whose move it is and names the one item that unblocks the most:
+The last line of the message above the footer stamp, below any file list, says whose move it is and names the one item that unblocks the most:
 
 ```
 🏒 ▶ Yours: 2. ADHD2 (gwyl to adopt)
