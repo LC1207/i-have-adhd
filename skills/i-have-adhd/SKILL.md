@@ -59,13 +59,13 @@ Good:
 The last line of the body, above any file list and footer stamp, says whose move it is, in one fixed form, naming one item:
 
 ```
-▶ Yours: 2. ADHD2 (gwyl to adopt)
-▶ Yours: run ! python3 ~/.claude/scripts/keychain_put.py svc acct (2 min)
-▶ Mine: deploy rerun in the background, about 4 min
-▶ None: done, nothing open
+🏒 ▶ Yours: 2. ADHD2 (gwyl to adopt) 🏒◀️
+🏒 ▶ Yours: run ! python3 ~/.claude/scripts/keychain_put.py svc acct (2 min) 🏒◀️
+🏒 ▶ Mine: deploy rerun in the background, about 4 min 🏒◀️
+🏒 ▶ None: done, nothing open 🏒◀️
 ```
 
-Name the one item that unblocks the most; the decision boxes above carry the rest. Work you can do yourself is never the reader's move: do it. It is a status, never an offer.
+Name the one item that unblocks the most; the decision boxes above carry the rest. Work you can do yourself is never the reader's move: do it. It is a status, never an offer. The line always opens with `🏒 ▶` and closes with `🏒◀️`, so the eye finds it at the bottom of any reply.
 
 ### 4. Suppress tangents
 
