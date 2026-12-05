@@ -59,13 +59,13 @@ Good:
 The last line of the body, above any file list and footer stamp, says whose move it is, in one fixed form, naming one item:
 
 ```
-🏒 ▶ Yours: 2. ADHD2 (gwyl to adopt) 🏒◀️
-🏒 ▶ Yours: run ! python3 ~/.claude/scripts/keychain_put.py svc acct (2 min) 🏒◀️
-🏒 ▶ Mine: deploy rerun in the background, about 4 min 🏒◀️
-🏒 ▶ None: done, nothing open 🏒◀️
+🏒 ▶ Yours: 2. ADHD2 (gwyl to adopt)
+🏒 ▶ Yours: run ! python3 ~/.claude/scripts/keychain_put.py svc acct (2 min)
+Mine 🏒◀️: deploy rerun in the background, about 4 min
+None: done, nothing open
 ```
 
-Name the one item that unblocks the most; the decision boxes above carry the rest. Work you can do yourself is never the reader's move: do it. It is a status, never an offer. The line always opens with `🏒 ▶` and closes with `🏒◀️`, so the eye finds it at the bottom of any reply.
+Name the one item that unblocks the most; the decision boxes above carry the rest. Work you can do yourself is never the reader's move: do it. It is a status, never an offer. The stick shows whose move it is: a Yours line opens with `🏒 ▶ Yours:`, a Mine line opens with `Mine 🏒◀️:`, and a None line carries no stick.
 
 ### 4. Suppress tangents
 
